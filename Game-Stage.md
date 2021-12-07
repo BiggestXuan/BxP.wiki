@@ -58,3 +58,28 @@ You will break and get bedrock, make sdxhop, and make ench bx ingot.
 If you use bedrock to make your tools or armor, you will gain unlimited durability.  
 
 Difficulty will set 1200
+
+# Ench Ingot
+
+Unlock this stage when you make ench ingot.  
+
+You can unlock ouhuang ingot, chaotic core , star power ,higher caigengzi ,mithminite ingot ,and mekanism's item.  
+
+Difficulty will set 1500
+
+# Chaotic core
+
+Unlock this stage when you make chaotic core.   
+
+You may think you will kill chaotic guardian to get chaotic shard, but if your server has a worldboard, you can use ench ingot to make chaotic shard!  
+
+Difficulty will set 2700
+
+# Avaritia Ingot
+
+Wow! If you can unlock this stage with no cheatr ,I want to have a meal with you!  
+
+I don't think you cost too many time to make this ingot!  
+
+Unlock this stage when you get avaritia ingot!  
+D

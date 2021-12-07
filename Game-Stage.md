@@ -79,7 +79,34 @@ Difficulty will set 2700
 
 Wow! If you can unlock this stage with no cheatr ,I want to have a meal with you!  
 
-I don't think you cost too many time to make this ingot!  
+I think you cost too many time to make this ingot!   
 
 Unlock this stage when you get avaritia ingot!  
-D
+
+Difficulty will set 4000
+
+# Final Ingot
+
+Wonderful! You have reached the end of the world!  
+
+Thanks you play my modpack!  
+
+Difficulty will set 6000
+
+
+***
+The game stages explained below will not affect the difficulty!
+
+# projecte
+
+Unlock this stage when you make translate table.  
+
+You can use projecte's some item!  
+
+# disabled
+
+If you don't use any command, you will not get this stage forever!   
+ 
+Some item will be disabled in this stage.  
+
+If you want to unlock this stage and you live in cheat mode,please use "/gamestage add @s disabled" command to unlock this stage.

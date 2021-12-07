@@ -20,3 +20,41 @@ And you can get taiga's ore and wyvern core!
 Difficulty will set 20  
 
 # Wyvern Core
+
+Unlock this stage when you make wyvern core , you can unlock bx ingot ,and nether ore.  
+
+Difficulty will set 50
+
+# BX Ingot
+
+Unlock this stage when you get BX ingot, you will unlock fusion ingot ,caigengzi, mithrillium ingot.
+
+By the way , if you use bx ingot to make your armor ,you will get 256 health draconic shield!
+
+Difficulty will set 150
+
+# Fusion Ingot
+
+Unlock this stage when you get fusion ingot, you should notice this ingot need botania to recipe.  
+
+You will see blood diamond ore and you can go to The End and Dark Deep world!  
+
+Difficulty will set 350
+
+# Dragon Heart 
+
+Unlock this stage when you kill ender dragon ,and gain her heart!  
+
+You can make awakened core and get dragon egg, this allows you to enter the twilight forest!  
+
+Difficulty will set 500
+
+# Awakened Core
+
+Unlock this stage when you make awakened core.  
+
+You will break and get bedrock, make sdxhop, and make ench bx ingot.  
+
+If you use bedrock to make your tools or armor, you will gain unlimited durability.  
+
+Difficulty will set 1200

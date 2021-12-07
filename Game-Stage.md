@@ -29,7 +29,7 @@ Difficulty will set 50
 
 Unlock this stage when you get BX ingot, you will unlock fusion ingot ,caigengzi, mithrillium ingot.
 
-By the way , if you use bx ingot to make your armor ,you will get 256 health draconic shield!
+By the way , if you use bx ingot to make your armor ,you will get 256 health draconic shield.
 
 Difficulty will set 150
 

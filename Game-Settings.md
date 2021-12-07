@@ -26,3 +26,35 @@ In my modpack ,if you want to attack mob, animal, boss, you at least get some ex
 * if you want to attack shulker ,or modpack players you will need 20 level!
 * if you want to attack less shoggoth ,you will need 30 level!
 * if you want to attack any boss, you will need reach 50 level(include wither, ender dragon ,sdxhop ,and any twilight forest boss)
+
+# Break Blocks
+Some ore need player reach some exp level!
+you can see this map!
+{  
+    1 : "minecraft:stone",  
+    2 : "minecraft:iron_ore",  
+    3 : "minecraft:gold_ore",  
+    4 : "minecraft:quartz_ore",  
+    5 : "minecraft:redstone_ore",  
+    7 : "minecraft:lapis_ore",  
+    8 : "abyssalcraft:coraliumore",  
+    10 : "minecraft:diamond_ore",  
+    12 : "scalinghealth:crystalore",  
+    13 : "draconicevolution:draconium_ore",  
+    15 : "minecraft:emerald_ore"  
+} // this map I copy me code 👍  
+
+By the way , you can break the bedrock and ender door!  
+But you want to get bedrock, you will need reach 10 level and 10 harvest level, and loss 7 exp level!  
+Want you get ender door, you will need reach 8 level and 4 harvest level, and loss 5 exp level !  
+
+If you see ore has "bxp" name ,you will need 30 exp level break this!  
+
+# Place Block
+you don't afraid this page , because only "modularmachinery" will need your exp level reach 30!  
+
+# Cactus
+I think cactus is a interesting plants, so I give cactus some damage!
+* If your health more than 7, you can break cactus and loss 6 health!
+* If your health less than 6 , you can't break cactus!
+* If you pick up the cactus ,you will loss half health(not kill you)!

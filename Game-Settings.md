@@ -3,7 +3,7 @@
 You cannot use any of the commands provided by the minecraft, but you can use the bxp command!
 
 Apart from:
-* If your game name is Biggest_Xuan;
+* If your game name is Biggest_Xuan.
 * Join the game is creative mode at first.
 
 # Death

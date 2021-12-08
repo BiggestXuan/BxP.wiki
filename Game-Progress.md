@@ -13,7 +13,7 @@ And you should make a bloodmagic altar ,and recipe a Thaumcraft's infusion.
 
 OK, you can make BX ingot now!  
 
-# Part Two
+# Part TWO
 
 First ,use caigengzi and BX ingot make gold caigengzi in Astral Altar.  
 
@@ -23,4 +23,25 @@ Use diamond block to make higher diamond block. And use this item to make a cai 
 
 Make super fertilizer and try to make oumang seed.  
 
-You should build a structure to use oumang seed make oumang ingot.
+You should build a structure to use oumang seed make oumang ingot.  
+
+When you get void ingot , plz go to The End kill the ender dragon, and go to twilight forest.  
+
+You should be careful, because if you death on twilight forest , you will lost a half exp level more.  
+
+So, I think you have been got fiery ingot.  
+
+In Thaumcraft , you can use fiery ingot, wyvern core ,mithrillium ingot , nether star to make adaminite ingot.  
+
+And, you should go on play blood magic ,you should get the highest diamond.  
+
+If you make awakened core, you can break bedrock!  
+
+Plz use xuanjing ingot, mithrillium ingot, blood magic diamond, higher diamond, bedrock to make oujin ingot.  
+
+Build a new machine , and input all of them ,to make sdxhop.  
+
+Use all the items in part two to make ench ingot.
+
+# Part Three
+

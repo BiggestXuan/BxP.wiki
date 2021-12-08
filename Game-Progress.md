@@ -43,5 +43,36 @@ Build a new machine , and input all of them ,to make sdxhop.
 
 Use all the items in part two to make ench ingot.
 
-# Part Three
+# Part THREE
 
+Welcome to the last part of the integration package. The last part is about endless greed.   
+
+You can play the game according to the JEI, so this chapter will be a little brief. If you find JEI obscure, you can come to me and chat.   
+
+First, you need to defeat the Chaos Guardian first(but you can make chaotic shard), and then upgrade all the injection devices to Chaos level.  
+
+Make neutron element collector, neutron element ingot with unstable metal.   
+
+Next, clear the ending part of the Twilight Forest to get the Embers Lamp.   
+
+Use glow stone and water to make Aether portal to reach the aether, get the relic (a record), and combine it with the lamp of embers to make the abysscraft Book.  
+
+Find the statue of Shuggs, add power to the book, until you reach Omuso, and get Isis ingot.
+
+Use some meat or Jaoxaono apple to make Cosmic Meatballs and Ultimate Stew.  
+
+Use Isis ingots, enchant BX ingots and all star cloaks to make star crystals.   
+
+Use the chaos injection device to make MINE_TNT. This item will explode when you hold the right button. Please be careful!   
+  
+Build the multi-block structure: European detector, singularity compressor, through these two structures, make catalyst,and all singularities.  
+
+Use Catalyst, oujin Ingot, oumang Ingot and Enchant BX Ingot and make ouhuang Ingot.   
+
+In the SD の steamed bun blast furnace, use SD's head, star crystals and chaotic fragments to synthesize really sdxhop.  
+
+Complete the multi-block structure: caigengzi Plantation, use Golden Gengzi, Enchant BX Ingot, Star Crystal and Isis Block to make really caigenzi.  
+
+Then use all the above items and all BX related items to synthesize avaritia catalyst, avaritia ingot.  
+
+Is completed in accordance with the FTB graduation chapter, so the entire integration package is over, thank you for playing!

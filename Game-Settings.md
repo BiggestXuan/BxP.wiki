@@ -18,7 +18,7 @@ If you death on twilight forest ,you level will be reduced by half !
 If you have death_protect when you death, you don't get any level loss!
 
 # Attack Entity
-In my modpack ,if you want to attack mob, animal, boss, you at least get some exp level!
+In my modpack ,if you want to attack mob, animal, boss, you at least get some exp level to attack them!
 
 * if you want to attack zombie, skeleton, spider, creeper, or animal , you need reach 1 level!
 * if you want to attack enderman ,you will need 5 level!
